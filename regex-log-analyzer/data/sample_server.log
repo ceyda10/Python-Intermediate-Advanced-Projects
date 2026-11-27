@@ -1,9 +1,9 @@
-2026-11-27 09:12:04 [INFO] IP: 192.168.1.10 - Kullanici girisi basarili: ceyda.koken@ornek.com
-2026-11-27 09:15:33 [WARNING] IP: 10.0.0.24 - Yuksek bellek kullanimi tespit edildi (%84)
-2026-11-27 09:18:11 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: admin hesabi icin hatali sifre
-2026-11-27 09:18:14 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: root hesabi icin hatali sifre
-2026-11-27 09:18:19 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: test hesabi icin hatali sifre
-2026-11-27 09:22:45 [INFO] IP: 192.168.1.15 - Profil guncellendi. Iletisim: 0532 456 78 90
-2026-11-27 09:30:02 [CRITICAL] IP: 45.33.32.156 - SQL Injection girisimi engellendi!
-2026-11-27 09:41:18 [ERROR] IP: 45.33.32.156 - FAILED LOGIN: yetkisiz erisim denemesi
-2026-11-27 10:05:50 [INFO] IP: 172.16.0.8 - Sifre sifirlama linki gonderildi: ahmet_yilmaz99@sirket.org | Tel: +905551234567
+2026-11-27 09:12:04 [INFO] IP: 192.168.1.10 - User login successful: ceyda.koken@ornek.com
+2026-11-27 09:15:33 [WARNING] IP: 10.0.0.24 - High memory usage detected (84%)
+2026-11-27 09:18:11 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: invalid password for admin account
+2026-11-27 09:18:14 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: invalid password for root account
+2026-11-27 09:18:19 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: invalid password for test account
+2026-11-27 09:22:45 [INFO] IP: 192.168.1.15 - Profile updated. Contact: 0532 456 78 90
+2026-11-27 09:30:02 [CRITICAL] IP: 45.33.32.156 - SQL Injection attempt blocked!
+2026-11-27 09:41:18 [ERROR] IP: 45.33.32.156 - FAILED LOGIN: unauthorized access attempt
+2026-11-27 10:05:50 [INFO] IP: 172.16.0.8 - Password reset link sent: ahmet_yilmaz99@sirket.org | Phone: +905551234567
