@@ -1,0 +1,9 @@
+2026-11-27 09:12:04 [INFO] IP: 192.168.1.10 - Kullanici girisi basarili: [EMAIL_HIDDEN]
+2026-11-27 09:15:33 [WARNING] IP: 10.0.0.24 - Yuksek bellek kullanimi tespit edildi (%84)
+2026-11-27 09:18:11 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: admin hesabi icin hatali sifre
+2026-11-27 09:18:14 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: root hesabi icin hatali sifre
+2026-11-27 09:18:19 [ERROR] IP: 185.220.101.4 - FAILED LOGIN: test hesabi icin hatali sifre
+2026-11-27 09:22:45 [INFO] IP: 192.168.1.15 - Profil guncellendi. Iletisim: [PHONE_HIDDEN]
+2026-11-27 09:30:02 [CRITICAL] IP: 45.33.32.156 - SQL Injection girisimi engellendi!
+2026-11-27 09:41:18 [ERROR] IP: 45.33.32.156 - FAILED LOGIN: yetkisiz erisim denemesi
+2026-11-27 10:05:50 [INFO] IP: 172.16.0.8 - Sifre sifirlama linki gonderildi: [EMAIL_HIDDEN] | Tel: [PHONE_HIDDEN]

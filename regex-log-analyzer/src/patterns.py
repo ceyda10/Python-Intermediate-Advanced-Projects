@@ -1,0 +1,5 @@
+TIMESTAMP_PATTERN = r"\d{4}-\d{2}-\d{2}\s\d{2}:\d{2}:\d{2}"
+LEVEL_PATTERN = r"\[(?:INFO|WARNING|ERROR|CRITICAL)\]"
+IP_PATTERN = r"\b(?:\d{1,3}\.){3}\d{1,3}\b"
+EMAIL_PATTERN = r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+PHONE_PATTERN = r"(?:\+90|0)?\s?5\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}"
