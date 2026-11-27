@@ -7,7 +7,7 @@ def read_logs(file_path):
         with open(file_path, "r", encoding="utf-8") as file:
             return file.readlines()
     except FileNotFoundError:
-        print("Hata: Log dosyası bulunamadı!")
+        print("Error: Log file not found!")
         return []
 
 
