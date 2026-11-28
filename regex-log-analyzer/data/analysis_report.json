@@ -1,0 +1,12 @@
+{
+    "log_levels": {
+        "INFO": 3,
+        "WARNING": 1,
+        "ERROR": 4,
+        "CRITICAL": 1
+    },
+    "suspicious_ips": {
+        "185.220.101.4": 3,
+        "45.33.32.156": 1
+    }
+}
