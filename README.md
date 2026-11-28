@@ -21,8 +21,9 @@ This repository contains intermediate and advanced Python projects.
 
 ### 2. RegEx Log Analyzer
 
-* **Overview:** A modular Python tool that parses server logs, counts log levels, flags IP addresses with failed login attempts, and masks sensitive personal data.
+* **Overview:** A modular Python tool that parses server logs, counts log levels, flags IP addresses with failed login attempts, masks sensitive personal data, and exports structured analysis reports in JSON format.
 * **Key Concepts:**
   * Pattern matching and text substitution with Python's `re` module
   * Modular project architecture (`patterns`, `parser`, `anonymizer`)
   * Automated PII anonymization (masking emails and phone numbers)
+  * Structured data serialization and reporting with Python's `json` module
