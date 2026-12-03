@@ -1,19 +1,23 @@
-# Crypto Currency Tracker
+# Python Intermediate & Advanced Projects
 
-A lightweight Python script that fetches live cryptocurrency prices via the CoinGecko API, compares them against user-defined target prices, and logs historical data with timestamps.
+A collection of Python exercises, fundamental algorithms, and practical mini-projects.
 
-## Features
+## Projects
 
-- **Live Price Tracking:** Fetches real-time prices for configured cryptocurrencies (e.g., Bitcoin, Ethereum) in TRY.
-- **Target Price Alerts:** Compares current market prices against targets set in `config.json` and triggers terminal alerts when targets are reached.
-- **Price History Logging:** Automatically records every check with a timestamp into `history.json`.
-- **Automated Loop & Safe Exit:** Runs continuously at set intervals (default: 60 seconds) and supports clean termination via `Ctrl + C`.
-- **Path-Independent Execution:** Uses dynamic file paths (`os.path`) so the script runs reliably from any working directory.
+### 1. [Crypto Currency Tracker](./crypto-currency-tracker)
+A lightweight Python script that fetches live cryptocurrency prices via the CoinGecko API, compares them against user-defined target prices, and logs historical data with timestamps into a JSON file.
+- **Tech:** Python, `requests`, `json`, `datetime`, `os`
 
-## Project Structure
+### 2. [Regex Log Analyzer](./regex-log-analyzer)
+A log-parsing utility that uses regular expressions to extract, filter, and structure server log data into clean JSON reports.
+- **Tech:** Python, `re`, `json`
 
-```text
-crypto-currency-tracker/
-├── tracker.py      # Main script for API requests, alerts, and logging
-├── config.json     # User configuration (coins, currency, target prices)
-└── history.json    # Auto-generated price history log
+### 3. [Secure Ledger](./secure_ledger.py)
+A Python script demonstrating structured data handling and ledger operations.
+
+## Getting Started
+
+Clone the repository and navigate to any project folder to view its specific `README.md` and requirements:
+
+```bash
+git clone [https://github.com/ceyda10/Python-Intermediate-Advanced-Projects.git](https://github.com/ceyda10/Python-Intermediate-Advanced-Projects.git)
