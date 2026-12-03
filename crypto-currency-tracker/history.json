@@ -1,0 +1,178 @@
+[
+    {
+        "timestamp": "2026-12-03 17:02:00",
+        "prices": {
+            "bitcoin": {
+                "try": 2671307
+            },
+            "ethereum": {
+                "try": 78797
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:18:31",
+        "prices": {
+            "bitcoin": {
+                "try": 2703118
+            },
+            "ethereum": {
+                "try": 79833
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:19:32",
+        "prices": {
+            "bitcoin": {
+                "try": 2697821
+            },
+            "ethereum": {
+                "try": 79748
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:20:32",
+        "prices": {
+            "bitcoin": {
+                "try": 2694064
+            },
+            "ethereum": {
+                "try": 79818
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:25:03",
+        "prices": {
+            "bitcoin": {
+                "try": 2686372
+            },
+            "ethereum": {
+                "try": 79644
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:26:04",
+        "prices": {
+            "bitcoin": {
+                "try": 2685332
+            },
+            "ethereum": {
+                "try": 79576
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:27:05",
+        "prices": {
+            "bitcoin": {
+                "try": 2685454
+            },
+            "ethereum": {
+                "try": 79554
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:28:05",
+        "prices": {
+            "bitcoin": {
+                "try": 2685075
+            },
+            "ethereum": {
+                "try": 79564
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:30:54",
+        "prices": {
+            "bitcoin": {
+                "try": 2684256
+            },
+            "ethereum": {
+                "try": 79629
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:31:55",
+        "prices": {
+            "bitcoin": {
+                "try": 2704151
+            },
+            "ethereum": {
+                "try": 80017
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:32:56",
+        "prices": {
+            "bitcoin": {
+                "try": 2705379
+            },
+            "ethereum": {
+                "try": 80055
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:33:57",
+        "prices": {
+            "bitcoin": {
+                "try": 2701161
+            },
+            "ethereum": {
+                "try": 79952
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:34:58",
+        "prices": {
+            "bitcoin": {
+                "try": 2696187
+            },
+            "ethereum": {
+                "try": 79917
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:35:58",
+        "prices": {
+            "bitcoin": {
+                "try": 2710759
+            },
+            "ethereum": {
+                "try": 80021
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:36:59",
+        "prices": {
+            "bitcoin": {
+                "try": 2719588
+            },
+            "ethereum": {
+                "try": 80204
+            }
+        }
+    },
+    {
+        "timestamp": "2026-12-03 17:38:00",
+        "prices": {
+            "bitcoin": {
+                "try": 2715581
+            },
+            "ethereum": {
+                "try": 80207
+            }
+        }
+    }
+]
