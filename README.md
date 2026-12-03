@@ -1,29 +1,19 @@
-# Python Intermediate & Advanced Projects
+# Crypto Currency Tracker
 
-This repository contains intermediate and advanced Python projects.
+A lightweight Python script that fetches live cryptocurrency prices via the CoinGecko API, compares them against user-defined target prices, and logs historical data with timestamps.
 
----
+## Features
 
-##  Projects
+- **Live Price Tracking:** Fetches real-time prices for configured cryptocurrencies (e.g., Bitcoin, Ethereum) in TRY.
+- **Target Price Alerts:** Compares current market prices against targets set in `config.json` and triggers terminal alerts when targets are reached.
+- **Price History Logging:** Automatically records every check with a timestamp into `history.json`.
+- **Automated Loop & Safe Exit:** Runs continuously at set intervals (default: 60 seconds) and supports clean termination via `Ctrl + C`.
+- **Path-Independent Execution:** Uses dynamic file paths (`os.path`) so the script runs reliably from any working directory.
 
-### 1. Secure Ledger
-* **Overview:** A file-based transaction tracking system designed to maintain data integrity and secure balance management.
-* **Key Concepts:**
-  * Object-Oriented Programming (OOP) & Encapsulation
-  * Data protection using @property getters and setters
-  * Low-level file stream handling with 'seek' and 'truncate'
----
+## Project Structure
 
-##  Focus Areas
-* **Data Integrity:** Preventing data corruption during file read/write operations.
-* **Modular Architecture:** Class-based, scalable, and clean code structure.
-* **Error Handling:** Safe handling of edge cases and unexpected inputs.
-
-### 2. RegEx Log Analyzer
-
-* **Overview:** A modular Python tool that parses server logs, counts log levels, flags IP addresses with failed login attempts, masks sensitive personal data, and exports structured analysis reports in JSON format.
-* **Key Concepts:**
-  * Pattern matching and text substitution with Python's `re` module
-  * Modular project architecture (`patterns`, `parser`, `anonymizer`)
-  * Automated PII anonymization (masking emails and phone numbers)
-  * Structured data serialization and reporting with Python's `json` module
+```text
+crypto-currency-tracker/
+├── tracker.py      # Main script for API requests, alerts, and logging
+├── config.json     # User configuration (coins, currency, target prices)
+└── history.json    # Auto-generated price history log

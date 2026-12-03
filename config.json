@@ -1,0 +1,20 @@
+{
+    "crypto": {
+        "bitcoin": {
+            "target_price": 4000000,
+            "currency": "try"
+        },
+        "ethereum": {
+            "target_price": 3500000,
+            "currency": "try"
+        }
+    },
+    "foreignCurrency": {
+        "USD": {
+            "target_price": 45.0
+        },
+        "EUR": {
+            "target_price": 50.0
+        }
+    }
+}
