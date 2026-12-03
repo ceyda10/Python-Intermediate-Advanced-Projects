@@ -15,4 +15,4 @@ A log-parsing utility that uses regular expressions to extract, filter, and stru
 ### 3. [Secure Ledger](./secure_ledger.py)
 A Python script demonstrating structured data handling and ledger operations.
 
-git clone [https://github.com/ceyda10/Python-Intermediate-Advanced-Projects.git](https://github.com/ceyda10/Python-Intermediate-Advanced-Projects.git)
+
